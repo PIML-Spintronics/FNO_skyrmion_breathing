@@ -1,0 +1,6 @@
+torch==2.14.1+cu126
+numpy==2.5.4
+scipy==1.18.1
+Pillow==12.3.0
+discretisedfield==0.92.0
+matplotlib==3.11.2
